@@ -27,58 +27,14 @@ This project focuses on analyzing supply chain operations to evaluate sales perf
 - Dashboard Screenshots
 
 
-<h2 align="center">📊 Power BI Dashboard Preview</h2>
+## 📊 Power BI Dashboard Preview
 
-<table>
+| Dashboard Page 1 | Dashboard Page 2 |
+|:---:|:---:|
+| ![Dashboard Page 1](Dashboard_Page_1.jpeg) | ![Dashboard Page 2](Dashboard_Page_2.jpeg) |
 
-  <tr>
-
-    <td align="center">
-
-      <img src="Dashboard_Page_1.jpeg" width="100%" />
-
-      <br/>
-
-      <b>Dashboard Page 1</b>
-
-    </td>
-
-    <td align="center">
-
-      <img src="Dashboard_Page_2.jpeg" width="100%" />
-
-      <br/>
-
-      <b>Dashboard Page 2</b>
-
-    </td>
-
-  </tr>
-
-  <tr>
-
-    <td align="center">
-
-      <img src="Dashboard_Page_3.jpeg" width="100%" />
-
-      <br/>
-
-      <b>Dashboard Page 3</b>
-
-    </td>
-
-    <td align="center">
-
-      <img src="Dashboard_Page_4.jpeg" width="100%" />
-
-      <br/>
-
-      <b>Dashboard Page 4</b>
-
-    </td>
-
-  </tr>
-
-</table>
+| Dashboard Page 3 | Dashboard Page 4 |
+|:---:|:---:|
+| ![Dashboard Page 3](Dashboard_Page_3.jpeg) | ![Dashboard Page 4](Dashboard_Page_4.jpeg) |
 
 
