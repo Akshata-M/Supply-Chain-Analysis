@@ -26,5 +26,59 @@ This project focuses on analyzing supply chain operations to evaluate sales perf
 - Supplier Performance Dataset
 - Dashboard Screenshots
 
-# Author
-Data Analytics Project
+
+<h2 align="center">📊 Power BI Dashboard Preview</h2>
+
+<table>
+
+  <tr>
+
+    <td align="center">
+
+      <img src="Dashboard_Page_1.jpeg" width="100%" />
+
+      <br/>
+
+      <b>Dashboard Page 1</b>
+
+    </td>
+
+    <td align="center">
+
+      <img src="Dashboard_Page_2.jpeg" width="100%" />
+
+      <br/>
+
+      <b>Dashboard Page 2</b>
+
+    </td>
+
+  </tr>
+
+  <tr>
+
+    <td align="center">
+
+      <img src="Dashboard_Page_3.jpeg" width="100%" />
+
+      <br/>
+
+      <b>Dashboard Page 3</b>
+
+    </td>
+
+    <td align="center">
+
+      <img src="Dashboard_Page_4.jpeg" width="100%" />
+
+      <br/>
+
+      <b>Dashboard Page 4</b>
+
+    </td>
+
+  </tr>
+
+</table>
+
+
